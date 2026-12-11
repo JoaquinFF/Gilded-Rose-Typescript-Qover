@@ -7,27 +7,21 @@ This is the Gilded Rose kata in TypeScript.
 Install dependencies
 
 ```sh
-npm install
+yarn install
 ```
 
 ## Run the unit tests from the Command-Line
 
-There are two unit test frameworks to choose from, Jest and Mocha.
+Tests use Jest.
 
 ```sh
-npm run test:jest
+yarn test:jest
 ```
 
 To run all tests in watch mode
 
 ```sh
-npm run test:jest:watch
-```
-
-Mocha
-
-```sh
-npm run test:mocha
+yarn test:jest:watch
 ```
 
 

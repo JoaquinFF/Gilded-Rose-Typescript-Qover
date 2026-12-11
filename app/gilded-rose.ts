@@ -10,6 +10,10 @@ export class Item {
   }
 }
 
+const AGED_BRIE = 'Aged Brie';
+const BACKSTAGE_PASS = 'Backstage passes to a TAFKAL80ETC concert';
+const SULFURAS = 'Sulfuras, Hand of Ragnaros';
+
 const MIN_QUALITY = 0;
 const MAX_QUALITY = 50;
 
@@ -65,9 +69,9 @@ function updateSulfuras(_item: Item): void {
 type UpdateRule = (item: Item) => void;
 
 function ruleFor(item: Item): UpdateRule {
-  if (item.name === 'Aged Brie') return updateAgedBrie;
-  if (item.name === 'Backstage passes to a TAFKAL80ETC concert') return updateBackstagePass;
-  if (item.name === 'Sulfuras, Hand of Ragnaros') return updateSulfuras;
+  if (item.name === AGED_BRIE) return updateAgedBrie;
+  if (item.name === BACKSTAGE_PASS) return updateBackstagePass;
+  if (item.name === SULFURAS) return updateSulfuras;
   return updateNormalItem;
 }
 

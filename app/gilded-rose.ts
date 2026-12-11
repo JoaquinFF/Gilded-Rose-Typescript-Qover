@@ -15,6 +15,7 @@ type UpdateRule = (item: Item) => void;
 const AGED_BRIE = 'Aged Brie';
 const BACKSTAGE_PASS = 'Backstage passes to a TAFKAL80ETC concert';
 const SULFURAS = 'Sulfuras, Hand of Ragnaros';
+const CONJURED_PREFIX = 'Conjured';
 
 const MIN_QUALITY = 0;
 const MAX_QUALITY = 50;
@@ -41,6 +42,16 @@ function updateNormalItem(item: Item): void {
   decreaseQuality(item);
   item.sellIn -= 1;
   if (isExpired(item)) {
+    decreaseQuality(item);
+  }
+}
+
+function updateConjuredItem(item: Item): void {
+  decreaseQuality(item);
+  decreaseQuality(item);
+  item.sellIn -= 1;
+  if (isExpired(item)) {
+    decreaseQuality(item);
     decreaseQuality(item);
   }
 }
@@ -75,6 +86,7 @@ function ruleFor(item: Item): UpdateRule {
   if (item.name === AGED_BRIE) return updateAgedBrie;
   if (item.name === BACKSTAGE_PASS) return updateBackstagePass;
   if (item.name === SULFURAS) return updateSulfuras;
+  if (item.name.startsWith(CONJURED_PREFIX)) return updateConjuredItem;
   return updateNormalItem;
 }
 

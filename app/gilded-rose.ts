@@ -58,6 +58,19 @@ function updateBackstagePass(item: Item): void {
   item.quality = item.quality - item.quality;
 }
 
+function updateSulfuras(_item: Item): void {
+  // Legendary item: sellIn and quality never change.
+}
+
+type UpdateRule = (item: Item) => void;
+
+function ruleFor(item: Item): UpdateRule {
+  if (item.name === 'Aged Brie') return updateAgedBrie;
+  if (item.name === 'Backstage passes to a TAFKAL80ETC concert') return updateBackstagePass;
+  if (item.name === 'Sulfuras, Hand of Ragnaros') return updateSulfuras;
+  return updateNormalItem;
+}
+
 export class GildedRose {
   items: Array<Item>;
 
@@ -68,20 +81,8 @@ export class GildedRose {
   updateQuality() {
     for (let i = 0; i < this.items.length; i++) {
       const item = this.items[i];
-
-      if (item.name == 'Sulfuras, Hand of Ragnaros') {
-        // Legendary item: sellIn and quality never change.
-        continue;
-      }
-      if (item.name == 'Aged Brie') {
-        updateAgedBrie(item);
-        continue;
-      }
-      if (item.name == 'Backstage passes to a TAFKAL80ETC concert') {
-        updateBackstagePass(item);
-        continue;
-      }
-      updateNormalItem(item);
+      const update = ruleFor(item);
+      update(item);
     }
 
     return this.items;

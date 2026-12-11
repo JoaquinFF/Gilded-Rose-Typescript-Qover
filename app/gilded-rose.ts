@@ -16,6 +16,8 @@ const SULFURAS = 'Sulfuras, Hand of Ragnaros';
 
 const MIN_QUALITY = 0;
 const MAX_QUALITY = 50;
+const BACKSTAGE_DOUBLE_RATE_DAYS = 10;
+const BACKSTAGE_TRIPLE_RATE_DAYS = 5;
 
 function increaseQuality(item: Item): void {
   if (item.quality < MAX_QUALITY) {
@@ -51,15 +53,15 @@ function updateAgedBrie(item: Item): void {
 
 function updateBackstagePass(item: Item): void {
   increaseQuality(item);
-  if (item.sellIn < 11) {
+  if (item.sellIn <= BACKSTAGE_DOUBLE_RATE_DAYS) {
     increaseQuality(item);
   }
-  if (item.sellIn < 6) {
+  if (item.sellIn <= BACKSTAGE_TRIPLE_RATE_DAYS) {
     increaseQuality(item);
   }
   item.sellIn = item.sellIn - 1;
   if (isExpired(item)) {
-    item.quality = item.quality - item.quality;
+    item.quality = MIN_QUALITY;
   }
 }
 

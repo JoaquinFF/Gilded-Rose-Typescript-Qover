@@ -1,19 +1,14 @@
 import { Item, GildedRose } from '@/gilded-rose';
 
 /**
- * This unit test uses [Jest Snapshot](https://goo.gl/fbAQLP).
- * 
- * There are two test cases here with different styles:
- * <li>"foo" is more similar to the unit test from the 'Java' version
- * <li>"thirtyDays" is more similar to the TextTest from the 'Java' version
- *
- * I suggest choosing one style to develop and deleting the other.
+ * Approval tests from the original kata (Jest snapshots).
+ * "thirtyDays" runs the golden master fixture for 30 days and snapshots its output.
  */
 
 describe('Gilded Rose Approval', () => {
 
   let gameConsoleOutput: string;
-  let originalConsoleLog: (message: any) => void;
+  let originalConsoleLog: typeof console.log;
   let originalProcessArgv: string[]
 
   function gameConsoleLog(msg: string) {

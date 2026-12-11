@@ -104,12 +104,31 @@ describe('Gilded Rose', () => {
     });
   });
 
-  describe('current behaviour worth knowing', () => {
-    it('treats Conjured items like normal items', () => {
-      // Will change on purpose when Conjured support is added.
-      expect(updateOnce(CONJURED, 10, 20).quality).toBe(19);
+  describe('Conjured items', () => {
+    it('degrade quality by 2 before the sell date', () => {
+      const item = updateOnce(CONJURED, 10, 20);
+
+      expect(item.sellIn).toBe(9);
+      expect(item.quality).toBe(18);
     });
 
+    it('degrade quality by 4 once the sell date has passed', () => {
+      const item = updateOnce(CONJURED, 0, 20);
+
+      expect(item.sellIn).toBe(-1);
+      expect(item.quality).toBe(16);
+    });
+
+    it('never let quality drop below zero', () => {
+      expect(updateOnce(CONJURED, 0, 3).quality).toBe(0);
+    });
+
+    it('include any item whose name starts with "Conjured"', () => {
+      expect(updateOnce('Conjured Sword', 10, 20).quality).toBe(18);
+    });
+  });
+
+  describe('current behaviour worth knowing', () => {
     it('matches special items by exact name only', () => {
       expect(updateOnce('Backstage passes to a Metallica concert', 5, 20).quality).toBe(19);
     });

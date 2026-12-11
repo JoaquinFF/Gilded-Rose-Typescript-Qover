@@ -1,0 +1,445 @@
+// Jest Snapshot v1, https://goo.gl/fbAQLP
+
+exports[`Gilded Rose golden master matrix characterizes one day for every name × sellIn × quality combination 1`] = `
+"foo | sellIn -1 | quality -1 -> sellIn -2 | quality -1
+foo | sellIn -1 | quality 0 -> sellIn -2 | quality 0
+foo | sellIn -1 | quality 1 -> sellIn -2 | quality 0
+foo | sellIn -1 | quality 2 -> sellIn -2 | quality 0
+foo | sellIn -1 | quality 48 -> sellIn -2 | quality 46
+foo | sellIn -1 | quality 49 -> sellIn -2 | quality 47
+foo | sellIn -1 | quality 50 -> sellIn -2 | quality 48
+foo | sellIn -1 | quality 51 -> sellIn -2 | quality 49
+foo | sellIn -1 | quality 80 -> sellIn -2 | quality 78
+foo | sellIn 0 | quality -1 -> sellIn -1 | quality -1
+foo | sellIn 0 | quality 0 -> sellIn -1 | quality 0
+foo | sellIn 0 | quality 1 -> sellIn -1 | quality 0
+foo | sellIn 0 | quality 2 -> sellIn -1 | quality 0
+foo | sellIn 0 | quality 48 -> sellIn -1 | quality 46
+foo | sellIn 0 | quality 49 -> sellIn -1 | quality 47
+foo | sellIn 0 | quality 50 -> sellIn -1 | quality 48
+foo | sellIn 0 | quality 51 -> sellIn -1 | quality 49
+foo | sellIn 0 | quality 80 -> sellIn -1 | quality 78
+foo | sellIn 1 | quality -1 -> sellIn 0 | quality -1
+foo | sellIn 1 | quality 0 -> sellIn 0 | quality 0
+foo | sellIn 1 | quality 1 -> sellIn 0 | quality 0
+foo | sellIn 1 | quality 2 -> sellIn 0 | quality 1
+foo | sellIn 1 | quality 48 -> sellIn 0 | quality 47
+foo | sellIn 1 | quality 49 -> sellIn 0 | quality 48
+foo | sellIn 1 | quality 50 -> sellIn 0 | quality 49
+foo | sellIn 1 | quality 51 -> sellIn 0 | quality 50
+foo | sellIn 1 | quality 80 -> sellIn 0 | quality 79
+foo | sellIn 5 | quality -1 -> sellIn 4 | quality -1
+foo | sellIn 5 | quality 0 -> sellIn 4 | quality 0
+foo | sellIn 5 | quality 1 -> sellIn 4 | quality 0
+foo | sellIn 5 | quality 2 -> sellIn 4 | quality 1
+foo | sellIn 5 | quality 48 -> sellIn 4 | quality 47
+foo | sellIn 5 | quality 49 -> sellIn 4 | quality 48
+foo | sellIn 5 | quality 50 -> sellIn 4 | quality 49
+foo | sellIn 5 | quality 51 -> sellIn 4 | quality 50
+foo | sellIn 5 | quality 80 -> sellIn 4 | quality 79
+foo | sellIn 6 | quality -1 -> sellIn 5 | quality -1
+foo | sellIn 6 | quality 0 -> sellIn 5 | quality 0
+foo | sellIn 6 | quality 1 -> sellIn 5 | quality 0
+foo | sellIn 6 | quality 2 -> sellIn 5 | quality 1
+foo | sellIn 6 | quality 48 -> sellIn 5 | quality 47
+foo | sellIn 6 | quality 49 -> sellIn 5 | quality 48
+foo | sellIn 6 | quality 50 -> sellIn 5 | quality 49
+foo | sellIn 6 | quality 51 -> sellIn 5 | quality 50
+foo | sellIn 6 | quality 80 -> sellIn 5 | quality 79
+foo | sellIn 10 | quality -1 -> sellIn 9 | quality -1
+foo | sellIn 10 | quality 0 -> sellIn 9 | quality 0
+foo | sellIn 10 | quality 1 -> sellIn 9 | quality 0
+foo | sellIn 10 | quality 2 -> sellIn 9 | quality 1
+foo | sellIn 10 | quality 48 -> sellIn 9 | quality 47
+foo | sellIn 10 | quality 49 -> sellIn 9 | quality 48
+foo | sellIn 10 | quality 50 -> sellIn 9 | quality 49
+foo | sellIn 10 | quality 51 -> sellIn 9 | quality 50
+foo | sellIn 10 | quality 80 -> sellIn 9 | quality 79
+foo | sellIn 11 | quality -1 -> sellIn 10 | quality -1
+foo | sellIn 11 | quality 0 -> sellIn 10 | quality 0
+foo | sellIn 11 | quality 1 -> sellIn 10 | quality 0
+foo | sellIn 11 | quality 2 -> sellIn 10 | quality 1
+foo | sellIn 11 | quality 48 -> sellIn 10 | quality 47
+foo | sellIn 11 | quality 49 -> sellIn 10 | quality 48
+foo | sellIn 11 | quality 50 -> sellIn 10 | quality 49
+foo | sellIn 11 | quality 51 -> sellIn 10 | quality 50
+foo | sellIn 11 | quality 80 -> sellIn 10 | quality 79
+Aged Brie | sellIn -1 | quality -1 -> sellIn -2 | quality 1
+Aged Brie | sellIn -1 | quality 0 -> sellIn -2 | quality 2
+Aged Brie | sellIn -1 | quality 1 -> sellIn -2 | quality 3
+Aged Brie | sellIn -1 | quality 2 -> sellIn -2 | quality 4
+Aged Brie | sellIn -1 | quality 48 -> sellIn -2 | quality 50
+Aged Brie | sellIn -1 | quality 49 -> sellIn -2 | quality 50
+Aged Brie | sellIn -1 | quality 50 -> sellIn -2 | quality 50
+Aged Brie | sellIn -1 | quality 51 -> sellIn -2 | quality 51
+Aged Brie | sellIn -1 | quality 80 -> sellIn -2 | quality 80
+Aged Brie | sellIn 0 | quality -1 -> sellIn -1 | quality 1
+Aged Brie | sellIn 0 | quality 0 -> sellIn -1 | quality 2
+Aged Brie | sellIn 0 | quality 1 -> sellIn -1 | quality 3
+Aged Brie | sellIn 0 | quality 2 -> sellIn -1 | quality 4
+Aged Brie | sellIn 0 | quality 48 -> sellIn -1 | quality 50
+Aged Brie | sellIn 0 | quality 49 -> sellIn -1 | quality 50
+Aged Brie | sellIn 0 | quality 50 -> sellIn -1 | quality 50
+Aged Brie | sellIn 0 | quality 51 -> sellIn -1 | quality 51
+Aged Brie | sellIn 0 | quality 80 -> sellIn -1 | quality 80
+Aged Brie | sellIn 1 | quality -1 -> sellIn 0 | quality 0
+Aged Brie | sellIn 1 | quality 0 -> sellIn 0 | quality 1
+Aged Brie | sellIn 1 | quality 1 -> sellIn 0 | quality 2
+Aged Brie | sellIn 1 | quality 2 -> sellIn 0 | quality 3
+Aged Brie | sellIn 1 | quality 48 -> sellIn 0 | quality 49
+Aged Brie | sellIn 1 | quality 49 -> sellIn 0 | quality 50
+Aged Brie | sellIn 1 | quality 50 -> sellIn 0 | quality 50
+Aged Brie | sellIn 1 | quality 51 -> sellIn 0 | quality 51
+Aged Brie | sellIn 1 | quality 80 -> sellIn 0 | quality 80
+Aged Brie | sellIn 5 | quality -1 -> sellIn 4 | quality 0
+Aged Brie | sellIn 5 | quality 0 -> sellIn 4 | quality 1
+Aged Brie | sellIn 5 | quality 1 -> sellIn 4 | quality 2
+Aged Brie | sellIn 5 | quality 2 -> sellIn 4 | quality 3
+Aged Brie | sellIn 5 | quality 48 -> sellIn 4 | quality 49
+Aged Brie | sellIn 5 | quality 49 -> sellIn 4 | quality 50
+Aged Brie | sellIn 5 | quality 50 -> sellIn 4 | quality 50
+Aged Brie | sellIn 5 | quality 51 -> sellIn 4 | quality 51
+Aged Brie | sellIn 5 | quality 80 -> sellIn 4 | quality 80
+Aged Brie | sellIn 6 | quality -1 -> sellIn 5 | quality 0
+Aged Brie | sellIn 6 | quality 0 -> sellIn 5 | quality 1
+Aged Brie | sellIn 6 | quality 1 -> sellIn 5 | quality 2
+Aged Brie | sellIn 6 | quality 2 -> sellIn 5 | quality 3
+Aged Brie | sellIn 6 | quality 48 -> sellIn 5 | quality 49
+Aged Brie | sellIn 6 | quality 49 -> sellIn 5 | quality 50
+Aged Brie | sellIn 6 | quality 50 -> sellIn 5 | quality 50
+Aged Brie | sellIn 6 | quality 51 -> sellIn 5 | quality 51
+Aged Brie | sellIn 6 | quality 80 -> sellIn 5 | quality 80
+Aged Brie | sellIn 10 | quality -1 -> sellIn 9 | quality 0
+Aged Brie | sellIn 10 | quality 0 -> sellIn 9 | quality 1
+Aged Brie | sellIn 10 | quality 1 -> sellIn 9 | quality 2
+Aged Brie | sellIn 10 | quality 2 -> sellIn 9 | quality 3
+Aged Brie | sellIn 10 | quality 48 -> sellIn 9 | quality 49
+Aged Brie | sellIn 10 | quality 49 -> sellIn 9 | quality 50
+Aged Brie | sellIn 10 | quality 50 -> sellIn 9 | quality 50
+Aged Brie | sellIn 10 | quality 51 -> sellIn 9 | quality 51
+Aged Brie | sellIn 10 | quality 80 -> sellIn 9 | quality 80
+Aged Brie | sellIn 11 | quality -1 -> sellIn 10 | quality 0
+Aged Brie | sellIn 11 | quality 0 -> sellIn 10 | quality 1
+Aged Brie | sellIn 11 | quality 1 -> sellIn 10 | quality 2
+Aged Brie | sellIn 11 | quality 2 -> sellIn 10 | quality 3
+Aged Brie | sellIn 11 | quality 48 -> sellIn 10 | quality 49
+Aged Brie | sellIn 11 | quality 49 -> sellIn 10 | quality 50
+Aged Brie | sellIn 11 | quality 50 -> sellIn 10 | quality 50
+Aged Brie | sellIn 11 | quality 51 -> sellIn 10 | quality 51
+Aged Brie | sellIn 11 | quality 80 -> sellIn 10 | quality 80
+Backstage passes to a TAFKAL80ETC concert | sellIn -1 | quality -1 -> sellIn -2 | quality 0
+Backstage passes to a TAFKAL80ETC concert | sellIn -1 | quality 0 -> sellIn -2 | quality 0
+Backstage passes to a TAFKAL80ETC concert | sellIn -1 | quality 1 -> sellIn -2 | quality 0
+Backstage passes to a TAFKAL80ETC concert | sellIn -1 | quality 2 -> sellIn -2 | quality 0
+Backstage passes to a TAFKAL80ETC concert | sellIn -1 | quality 48 -> sellIn -2 | quality 0
+Backstage passes to a TAFKAL80ETC concert | sellIn -1 | quality 49 -> sellIn -2 | quality 0
+Backstage passes to a TAFKAL80ETC concert | sellIn -1 | quality 50 -> sellIn -2 | quality 0
+Backstage passes to a TAFKAL80ETC concert | sellIn -1 | quality 51 -> sellIn -2 | quality 0
+Backstage passes to a TAFKAL80ETC concert | sellIn -1 | quality 80 -> sellIn -2 | quality 0
+Backstage passes to a TAFKAL80ETC concert | sellIn 0 | quality -1 -> sellIn -1 | quality 0
+Backstage passes to a TAFKAL80ETC concert | sellIn 0 | quality 0 -> sellIn -1 | quality 0
+Backstage passes to a TAFKAL80ETC concert | sellIn 0 | quality 1 -> sellIn -1 | quality 0
+Backstage passes to a TAFKAL80ETC concert | sellIn 0 | quality 2 -> sellIn -1 | quality 0
+Backstage passes to a TAFKAL80ETC concert | sellIn 0 | quality 48 -> sellIn -1 | quality 0
+Backstage passes to a TAFKAL80ETC concert | sellIn 0 | quality 49 -> sellIn -1 | quality 0
+Backstage passes to a TAFKAL80ETC concert | sellIn 0 | quality 50 -> sellIn -1 | quality 0
+Backstage passes to a TAFKAL80ETC concert | sellIn 0 | quality 51 -> sellIn -1 | quality 0
+Backstage passes to a TAFKAL80ETC concert | sellIn 0 | quality 80 -> sellIn -1 | quality 0
+Backstage passes to a TAFKAL80ETC concert | sellIn 1 | quality -1 -> sellIn 0 | quality 2
+Backstage passes to a TAFKAL80ETC concert | sellIn 1 | quality 0 -> sellIn 0 | quality 3
+Backstage passes to a TAFKAL80ETC concert | sellIn 1 | quality 1 -> sellIn 0 | quality 4
+Backstage passes to a TAFKAL80ETC concert | sellIn 1 | quality 2 -> sellIn 0 | quality 5
+Backstage passes to a TAFKAL80ETC concert | sellIn 1 | quality 48 -> sellIn 0 | quality 50
+Backstage passes to a TAFKAL80ETC concert | sellIn 1 | quality 49 -> sellIn 0 | quality 50
+Backstage passes to a TAFKAL80ETC concert | sellIn 1 | quality 50 -> sellIn 0 | quality 50
+Backstage passes to a TAFKAL80ETC concert | sellIn 1 | quality 51 -> sellIn 0 | quality 51
+Backstage passes to a TAFKAL80ETC concert | sellIn 1 | quality 80 -> sellIn 0 | quality 80
+Backstage passes to a TAFKAL80ETC concert | sellIn 5 | quality -1 -> sellIn 4 | quality 2
+Backstage passes to a TAFKAL80ETC concert | sellIn 5 | quality 0 -> sellIn 4 | quality 3
+Backstage passes to a TAFKAL80ETC concert | sellIn 5 | quality 1 -> sellIn 4 | quality 4
+Backstage passes to a TAFKAL80ETC concert | sellIn 5 | quality 2 -> sellIn 4 | quality 5
+Backstage passes to a TAFKAL80ETC concert | sellIn 5 | quality 48 -> sellIn 4 | quality 50
+Backstage passes to a TAFKAL80ETC concert | sellIn 5 | quality 49 -> sellIn 4 | quality 50
+Backstage passes to a TAFKAL80ETC concert | sellIn 5 | quality 50 -> sellIn 4 | quality 50
+Backstage passes to a TAFKAL80ETC concert | sellIn 5 | quality 51 -> sellIn 4 | quality 51
+Backstage passes to a TAFKAL80ETC concert | sellIn 5 | quality 80 -> sellIn 4 | quality 80
+Backstage passes to a TAFKAL80ETC concert | sellIn 6 | quality -1 -> sellIn 5 | quality 1
+Backstage passes to a TAFKAL80ETC concert | sellIn 6 | quality 0 -> sellIn 5 | quality 2
+Backstage passes to a TAFKAL80ETC concert | sellIn 6 | quality 1 -> sellIn 5 | quality 3
+Backstage passes to a TAFKAL80ETC concert | sellIn 6 | quality 2 -> sellIn 5 | quality 4
+Backstage passes to a TAFKAL80ETC concert | sellIn 6 | quality 48 -> sellIn 5 | quality 50
+Backstage passes to a TAFKAL80ETC concert | sellIn 6 | quality 49 -> sellIn 5 | quality 50
+Backstage passes to a TAFKAL80ETC concert | sellIn 6 | quality 50 -> sellIn 5 | quality 50
+Backstage passes to a TAFKAL80ETC concert | sellIn 6 | quality 51 -> sellIn 5 | quality 51
+Backstage passes to a TAFKAL80ETC concert | sellIn 6 | quality 80 -> sellIn 5 | quality 80
+Backstage passes to a TAFKAL80ETC concert | sellIn 10 | quality -1 -> sellIn 9 | quality 1
+Backstage passes to a TAFKAL80ETC concert | sellIn 10 | quality 0 -> sellIn 9 | quality 2
+Backstage passes to a TAFKAL80ETC concert | sellIn 10 | quality 1 -> sellIn 9 | quality 3
+Backstage passes to a TAFKAL80ETC concert | sellIn 10 | quality 2 -> sellIn 9 | quality 4
+Backstage passes to a TAFKAL80ETC concert | sellIn 10 | quality 48 -> sellIn 9 | quality 50
+Backstage passes to a TAFKAL80ETC concert | sellIn 10 | quality 49 -> sellIn 9 | quality 50
+Backstage passes to a TAFKAL80ETC concert | sellIn 10 | quality 50 -> sellIn 9 | quality 50
+Backstage passes to a TAFKAL80ETC concert | sellIn 10 | quality 51 -> sellIn 9 | quality 51
+Backstage passes to a TAFKAL80ETC concert | sellIn 10 | quality 80 -> sellIn 9 | quality 80
+Backstage passes to a TAFKAL80ETC concert | sellIn 11 | quality -1 -> sellIn 10 | quality 0
+Backstage passes to a TAFKAL80ETC concert | sellIn 11 | quality 0 -> sellIn 10 | quality 1
+Backstage passes to a TAFKAL80ETC concert | sellIn 11 | quality 1 -> sellIn 10 | quality 2
+Backstage passes to a TAFKAL80ETC concert | sellIn 11 | quality 2 -> sellIn 10 | quality 3
+Backstage passes to a TAFKAL80ETC concert | sellIn 11 | quality 48 -> sellIn 10 | quality 49
+Backstage passes to a TAFKAL80ETC concert | sellIn 11 | quality 49 -> sellIn 10 | quality 50
+Backstage passes to a TAFKAL80ETC concert | sellIn 11 | quality 50 -> sellIn 10 | quality 50
+Backstage passes to a TAFKAL80ETC concert | sellIn 11 | quality 51 -> sellIn 10 | quality 51
+Backstage passes to a TAFKAL80ETC concert | sellIn 11 | quality 80 -> sellIn 10 | quality 80
+Sulfuras, Hand of Ragnaros | sellIn -1 | quality -1 -> sellIn -1 | quality -1
+Sulfuras, Hand of Ragnaros | sellIn -1 | quality 0 -> sellIn -1 | quality 0
+Sulfuras, Hand of Ragnaros | sellIn -1 | quality 1 -> sellIn -1 | quality 1
+Sulfuras, Hand of Ragnaros | sellIn -1 | quality 2 -> sellIn -1 | quality 2
+Sulfuras, Hand of Ragnaros | sellIn -1 | quality 48 -> sellIn -1 | quality 48
+Sulfuras, Hand of Ragnaros | sellIn -1 | quality 49 -> sellIn -1 | quality 49
+Sulfuras, Hand of Ragnaros | sellIn -1 | quality 50 -> sellIn -1 | quality 50
+Sulfuras, Hand of Ragnaros | sellIn -1 | quality 51 -> sellIn -1 | quality 51
+Sulfuras, Hand of Ragnaros | sellIn -1 | quality 80 -> sellIn -1 | quality 80
+Sulfuras, Hand of Ragnaros | sellIn 0 | quality -1 -> sellIn 0 | quality -1
+Sulfuras, Hand of Ragnaros | sellIn 0 | quality 0 -> sellIn 0 | quality 0
+Sulfuras, Hand of Ragnaros | sellIn 0 | quality 1 -> sellIn 0 | quality 1
+Sulfuras, Hand of Ragnaros | sellIn 0 | quality 2 -> sellIn 0 | quality 2
+Sulfuras, Hand of Ragnaros | sellIn 0 | quality 48 -> sellIn 0 | quality 48
+Sulfuras, Hand of Ragnaros | sellIn 0 | quality 49 -> sellIn 0 | quality 49
+Sulfuras, Hand of Ragnaros | sellIn 0 | quality 50 -> sellIn 0 | quality 50
+Sulfuras, Hand of Ragnaros | sellIn 0 | quality 51 -> sellIn 0 | quality 51
+Sulfuras, Hand of Ragnaros | sellIn 0 | quality 80 -> sellIn 0 | quality 80
+Sulfuras, Hand of Ragnaros | sellIn 1 | quality -1 -> sellIn 1 | quality -1
+Sulfuras, Hand of Ragnaros | sellIn 1 | quality 0 -> sellIn 1 | quality 0
+Sulfuras, Hand of Ragnaros | sellIn 1 | quality 1 -> sellIn 1 | quality 1
+Sulfuras, Hand of Ragnaros | sellIn 1 | quality 2 -> sellIn 1 | quality 2
+Sulfuras, Hand of Ragnaros | sellIn 1 | quality 48 -> sellIn 1 | quality 48
+Sulfuras, Hand of Ragnaros | sellIn 1 | quality 49 -> sellIn 1 | quality 49
+Sulfuras, Hand of Ragnaros | sellIn 1 | quality 50 -> sellIn 1 | quality 50
+Sulfuras, Hand of Ragnaros | sellIn 1 | quality 51 -> sellIn 1 | quality 51
+Sulfuras, Hand of Ragnaros | sellIn 1 | quality 80 -> sellIn 1 | quality 80
+Sulfuras, Hand of Ragnaros | sellIn 5 | quality -1 -> sellIn 5 | quality -1
+Sulfuras, Hand of Ragnaros | sellIn 5 | quality 0 -> sellIn 5 | quality 0
+Sulfuras, Hand of Ragnaros | sellIn 5 | quality 1 -> sellIn 5 | quality 1
+Sulfuras, Hand of Ragnaros | sellIn 5 | quality 2 -> sellIn 5 | quality 2
+Sulfuras, Hand of Ragnaros | sellIn 5 | quality 48 -> sellIn 5 | quality 48
+Sulfuras, Hand of Ragnaros | sellIn 5 | quality 49 -> sellIn 5 | quality 49
+Sulfuras, Hand of Ragnaros | sellIn 5 | quality 50 -> sellIn 5 | quality 50
+Sulfuras, Hand of Ragnaros | sellIn 5 | quality 51 -> sellIn 5 | quality 51
+Sulfuras, Hand of Ragnaros | sellIn 5 | quality 80 -> sellIn 5 | quality 80
+Sulfuras, Hand of Ragnaros | sellIn 6 | quality -1 -> sellIn 6 | quality -1
+Sulfuras, Hand of Ragnaros | sellIn 6 | quality 0 -> sellIn 6 | quality 0
+Sulfuras, Hand of Ragnaros | sellIn 6 | quality 1 -> sellIn 6 | quality 1
+Sulfuras, Hand of Ragnaros | sellIn 6 | quality 2 -> sellIn 6 | quality 2
+Sulfuras, Hand of Ragnaros | sellIn 6 | quality 48 -> sellIn 6 | quality 48
+Sulfuras, Hand of Ragnaros | sellIn 6 | quality 49 -> sellIn 6 | quality 49
+Sulfuras, Hand of Ragnaros | sellIn 6 | quality 50 -> sellIn 6 | quality 50
+Sulfuras, Hand of Ragnaros | sellIn 6 | quality 51 -> sellIn 6 | quality 51
+Sulfuras, Hand of Ragnaros | sellIn 6 | quality 80 -> sellIn 6 | quality 80
+Sulfuras, Hand of Ragnaros | sellIn 10 | quality -1 -> sellIn 10 | quality -1
+Sulfuras, Hand of Ragnaros | sellIn 10 | quality 0 -> sellIn 10 | quality 0
+Sulfuras, Hand of Ragnaros | sellIn 10 | quality 1 -> sellIn 10 | quality 1
+Sulfuras, Hand of Ragnaros | sellIn 10 | quality 2 -> sellIn 10 | quality 2
+Sulfuras, Hand of Ragnaros | sellIn 10 | quality 48 -> sellIn 10 | quality 48
+Sulfuras, Hand of Ragnaros | sellIn 10 | quality 49 -> sellIn 10 | quality 49
+Sulfuras, Hand of Ragnaros | sellIn 10 | quality 50 -> sellIn 10 | quality 50
+Sulfuras, Hand of Ragnaros | sellIn 10 | quality 51 -> sellIn 10 | quality 51
+Sulfuras, Hand of Ragnaros | sellIn 10 | quality 80 -> sellIn 10 | quality 80
+Sulfuras, Hand of Ragnaros | sellIn 11 | quality -1 -> sellIn 11 | quality -1
+Sulfuras, Hand of Ragnaros | sellIn 11 | quality 0 -> sellIn 11 | quality 0
+Sulfuras, Hand of Ragnaros | sellIn 11 | quality 1 -> sellIn 11 | quality 1
+Sulfuras, Hand of Ragnaros | sellIn 11 | quality 2 -> sellIn 11 | quality 2
+Sulfuras, Hand of Ragnaros | sellIn 11 | quality 48 -> sellIn 11 | quality 48
+Sulfuras, Hand of Ragnaros | sellIn 11 | quality 49 -> sellIn 11 | quality 49
+Sulfuras, Hand of Ragnaros | sellIn 11 | quality 50 -> sellIn 11 | quality 50
+Sulfuras, Hand of Ragnaros | sellIn 11 | quality 51 -> sellIn 11 | quality 51
+Sulfuras, Hand of Ragnaros | sellIn 11 | quality 80 -> sellIn 11 | quality 80
+Conjured Mana Cake | sellIn -1 | quality -1 -> sellIn -2 | quality -1
+Conjured Mana Cake | sellIn -1 | quality 0 -> sellIn -2 | quality 0
+Conjured Mana Cake | sellIn -1 | quality 1 -> sellIn -2 | quality 0
+Conjured Mana Cake | sellIn -1 | quality 2 -> sellIn -2 | quality 0
+Conjured Mana Cake | sellIn -1 | quality 48 -> sellIn -2 | quality 46
+Conjured Mana Cake | sellIn -1 | quality 49 -> sellIn -2 | quality 47
+Conjured Mana Cake | sellIn -1 | quality 50 -> sellIn -2 | quality 48
+Conjured Mana Cake | sellIn -1 | quality 51 -> sellIn -2 | quality 49
+Conjured Mana Cake | sellIn -1 | quality 80 -> sellIn -2 | quality 78
+Conjured Mana Cake | sellIn 0 | quality -1 -> sellIn -1 | quality -1
+Conjured Mana Cake | sellIn 0 | quality 0 -> sellIn -1 | quality 0
+Conjured Mana Cake | sellIn 0 | quality 1 -> sellIn -1 | quality 0
+Conjured Mana Cake | sellIn 0 | quality 2 -> sellIn -1 | quality 0
+Conjured Mana Cake | sellIn 0 | quality 48 -> sellIn -1 | quality 46
+Conjured Mana Cake | sellIn 0 | quality 49 -> sellIn -1 | quality 47
+Conjured Mana Cake | sellIn 0 | quality 50 -> sellIn -1 | quality 48
+Conjured Mana Cake | sellIn 0 | quality 51 -> sellIn -1 | quality 49
+Conjured Mana Cake | sellIn 0 | quality 80 -> sellIn -1 | quality 78
+Conjured Mana Cake | sellIn 1 | quality -1 -> sellIn 0 | quality -1
+Conjured Mana Cake | sellIn 1 | quality 0 -> sellIn 0 | quality 0
+Conjured Mana Cake | sellIn 1 | quality 1 -> sellIn 0 | quality 0
+Conjured Mana Cake | sellIn 1 | quality 2 -> sellIn 0 | quality 1
+Conjured Mana Cake | sellIn 1 | quality 48 -> sellIn 0 | quality 47
+Conjured Mana Cake | sellIn 1 | quality 49 -> sellIn 0 | quality 48
+Conjured Mana Cake | sellIn 1 | quality 50 -> sellIn 0 | quality 49
+Conjured Mana Cake | sellIn 1 | quality 51 -> sellIn 0 | quality 50
+Conjured Mana Cake | sellIn 1 | quality 80 -> sellIn 0 | quality 79
+Conjured Mana Cake | sellIn 5 | quality -1 -> sellIn 4 | quality -1
+Conjured Mana Cake | sellIn 5 | quality 0 -> sellIn 4 | quality 0
+Conjured Mana Cake | sellIn 5 | quality 1 -> sellIn 4 | quality 0
+Conjured Mana Cake | sellIn 5 | quality 2 -> sellIn 4 | quality 1
+Conjured Mana Cake | sellIn 5 | quality 48 -> sellIn 4 | quality 47
+Conjured Mana Cake | sellIn 5 | quality 49 -> sellIn 4 | quality 48
+Conjured Mana Cake | sellIn 5 | quality 50 -> sellIn 4 | quality 49
+Conjured Mana Cake | sellIn 5 | quality 51 -> sellIn 4 | quality 50
+Conjured Mana Cake | sellIn 5 | quality 80 -> sellIn 4 | quality 79
+Conjured Mana Cake | sellIn 6 | quality -1 -> sellIn 5 | quality -1
+Conjured Mana Cake | sellIn 6 | quality 0 -> sellIn 5 | quality 0
+Conjured Mana Cake | sellIn 6 | quality 1 -> sellIn 5 | quality 0
+Conjured Mana Cake | sellIn 6 | quality 2 -> sellIn 5 | quality 1
+Conjured Mana Cake | sellIn 6 | quality 48 -> sellIn 5 | quality 47
+Conjured Mana Cake | sellIn 6 | quality 49 -> sellIn 5 | quality 48
+Conjured Mana Cake | sellIn 6 | quality 50 -> sellIn 5 | quality 49
+Conjured Mana Cake | sellIn 6 | quality 51 -> sellIn 5 | quality 50
+Conjured Mana Cake | sellIn 6 | quality 80 -> sellIn 5 | quality 79
+Conjured Mana Cake | sellIn 10 | quality -1 -> sellIn 9 | quality -1
+Conjured Mana Cake | sellIn 10 | quality 0 -> sellIn 9 | quality 0
+Conjured Mana Cake | sellIn 10 | quality 1 -> sellIn 9 | quality 0
+Conjured Mana Cake | sellIn 10 | quality 2 -> sellIn 9 | quality 1
+Conjured Mana Cake | sellIn 10 | quality 48 -> sellIn 9 | quality 47
+Conjured Mana Cake | sellIn 10 | quality 49 -> sellIn 9 | quality 48
+Conjured Mana Cake | sellIn 10 | quality 50 -> sellIn 9 | quality 49
+Conjured Mana Cake | sellIn 10 | quality 51 -> sellIn 9 | quality 50
+Conjured Mana Cake | sellIn 10 | quality 80 -> sellIn 9 | quality 79
+Conjured Mana Cake | sellIn 11 | quality -1 -> sellIn 10 | quality -1
+Conjured Mana Cake | sellIn 11 | quality 0 -> sellIn 10 | quality 0
+Conjured Mana Cake | sellIn 11 | quality 1 -> sellIn 10 | quality 0
+Conjured Mana Cake | sellIn 11 | quality 2 -> sellIn 10 | quality 1
+Conjured Mana Cake | sellIn 11 | quality 48 -> sellIn 10 | quality 47
+Conjured Mana Cake | sellIn 11 | quality 49 -> sellIn 10 | quality 48
+Conjured Mana Cake | sellIn 11 | quality 50 -> sellIn 10 | quality 49
+Conjured Mana Cake | sellIn 11 | quality 51 -> sellIn 10 | quality 50
+Conjured Mana Cake | sellIn 11 | quality 80 -> sellIn 10 | quality 79
+Backstage passes to a Metallica concert | sellIn -1 | quality -1 -> sellIn -2 | quality -1
+Backstage passes to a Metallica concert | sellIn -1 | quality 0 -> sellIn -2 | quality 0
+Backstage passes to a Metallica concert | sellIn -1 | quality 1 -> sellIn -2 | quality 0
+Backstage passes to a Metallica concert | sellIn -1 | quality 2 -> sellIn -2 | quality 0
+Backstage passes to a Metallica concert | sellIn -1 | quality 48 -> sellIn -2 | quality 46
+Backstage passes to a Metallica concert | sellIn -1 | quality 49 -> sellIn -2 | quality 47
+Backstage passes to a Metallica concert | sellIn -1 | quality 50 -> sellIn -2 | quality 48
+Backstage passes to a Metallica concert | sellIn -1 | quality 51 -> sellIn -2 | quality 49
+Backstage passes to a Metallica concert | sellIn -1 | quality 80 -> sellIn -2 | quality 78
+Backstage passes to a Metallica concert | sellIn 0 | quality -1 -> sellIn -1 | quality -1
+Backstage passes to a Metallica concert | sellIn 0 | quality 0 -> sellIn -1 | quality 0
+Backstage passes to a Metallica concert | sellIn 0 | quality 1 -> sellIn -1 | quality 0
+Backstage passes to a Metallica concert | sellIn 0 | quality 2 -> sellIn -1 | quality 0
+Backstage passes to a Metallica concert | sellIn 0 | quality 48 -> sellIn -1 | quality 46
+Backstage passes to a Metallica concert | sellIn 0 | quality 49 -> sellIn -1 | quality 47
+Backstage passes to a Metallica concert | sellIn 0 | quality 50 -> sellIn -1 | quality 48
+Backstage passes to a Metallica concert | sellIn 0 | quality 51 -> sellIn -1 | quality 49
+Backstage passes to a Metallica concert | sellIn 0 | quality 80 -> sellIn -1 | quality 78
+Backstage passes to a Metallica concert | sellIn 1 | quality -1 -> sellIn 0 | quality -1
+Backstage passes to a Metallica concert | sellIn 1 | quality 0 -> sellIn 0 | quality 0
+Backstage passes to a Metallica concert | sellIn 1 | quality 1 -> sellIn 0 | quality 0
+Backstage passes to a Metallica concert | sellIn 1 | quality 2 -> sellIn 0 | quality 1
+Backstage passes to a Metallica concert | sellIn 1 | quality 48 -> sellIn 0 | quality 47
+Backstage passes to a Metallica concert | sellIn 1 | quality 49 -> sellIn 0 | quality 48
+Backstage passes to a Metallica concert | sellIn 1 | quality 50 -> sellIn 0 | quality 49
+Backstage passes to a Metallica concert | sellIn 1 | quality 51 -> sellIn 0 | quality 50
+Backstage passes to a Metallica concert | sellIn 1 | quality 80 -> sellIn 0 | quality 79
+Backstage passes to a Metallica concert | sellIn 5 | quality -1 -> sellIn 4 | quality -1
+Backstage passes to a Metallica concert | sellIn 5 | quality 0 -> sellIn 4 | quality 0
+Backstage passes to a Metallica concert | sellIn 5 | quality 1 -> sellIn 4 | quality 0
+Backstage passes to a Metallica concert | sellIn 5 | quality 2 -> sellIn 4 | quality 1
+Backstage passes to a Metallica concert | sellIn 5 | quality 48 -> sellIn 4 | quality 47
+Backstage passes to a Metallica concert | sellIn 5 | quality 49 -> sellIn 4 | quality 48
+Backstage passes to a Metallica concert | sellIn 5 | quality 50 -> sellIn 4 | quality 49
+Backstage passes to a Metallica concert | sellIn 5 | quality 51 -> sellIn 4 | quality 50
+Backstage passes to a Metallica concert | sellIn 5 | quality 80 -> sellIn 4 | quality 79
+Backstage passes to a Metallica concert | sellIn 6 | quality -1 -> sellIn 5 | quality -1
+Backstage passes to a Metallica concert | sellIn 6 | quality 0 -> sellIn 5 | quality 0
+Backstage passes to a Metallica concert | sellIn 6 | quality 1 -> sellIn 5 | quality 0
+Backstage passes to a Metallica concert | sellIn 6 | quality 2 -> sellIn 5 | quality 1
+Backstage passes to a Metallica concert | sellIn 6 | quality 48 -> sellIn 5 | quality 47
+Backstage passes to a Metallica concert | sellIn 6 | quality 49 -> sellIn 5 | quality 48
+Backstage passes to a Metallica concert | sellIn 6 | quality 50 -> sellIn 5 | quality 49
+Backstage passes to a Metallica concert | sellIn 6 | quality 51 -> sellIn 5 | quality 50
+Backstage passes to a Metallica concert | sellIn 6 | quality 80 -> sellIn 5 | quality 79
+Backstage passes to a Metallica concert | sellIn 10 | quality -1 -> sellIn 9 | quality -1
+Backstage passes to a Metallica concert | sellIn 10 | quality 0 -> sellIn 9 | quality 0
+Backstage passes to a Metallica concert | sellIn 10 | quality 1 -> sellIn 9 | quality 0
+Backstage passes to a Metallica concert | sellIn 10 | quality 2 -> sellIn 9 | quality 1
+Backstage passes to a Metallica concert | sellIn 10 | quality 48 -> sellIn 9 | quality 47
+Backstage passes to a Metallica concert | sellIn 10 | quality 49 -> sellIn 9 | quality 48
+Backstage passes to a Metallica concert | sellIn 10 | quality 50 -> sellIn 9 | quality 49
+Backstage passes to a Metallica concert | sellIn 10 | quality 51 -> sellIn 9 | quality 50
+Backstage passes to a Metallica concert | sellIn 10 | quality 80 -> sellIn 9 | quality 79
+Backstage passes to a Metallica concert | sellIn 11 | quality -1 -> sellIn 10 | quality -1
+Backstage passes to a Metallica concert | sellIn 11 | quality 0 -> sellIn 10 | quality 0
+Backstage passes to a Metallica concert | sellIn 11 | quality 1 -> sellIn 10 | quality 0
+Backstage passes to a Metallica concert | sellIn 11 | quality 2 -> sellIn 10 | quality 1
+Backstage passes to a Metallica concert | sellIn 11 | quality 48 -> sellIn 10 | quality 47
+Backstage passes to a Metallica concert | sellIn 11 | quality 49 -> sellIn 10 | quality 48
+Backstage passes to a Metallica concert | sellIn 11 | quality 50 -> sellIn 10 | quality 49
+Backstage passes to a Metallica concert | sellIn 11 | quality 51 -> sellIn 10 | quality 50
+Backstage passes to a Metallica concert | sellIn 11 | quality 80 -> sellIn 10 | quality 79
+aged brie | sellIn -1 | quality -1 -> sellIn -2 | quality -1
+aged brie | sellIn -1 | quality 0 -> sellIn -2 | quality 0
+aged brie | sellIn -1 | quality 1 -> sellIn -2 | quality 0
+aged brie | sellIn -1 | quality 2 -> sellIn -2 | quality 0
+aged brie | sellIn -1 | quality 48 -> sellIn -2 | quality 46
+aged brie | sellIn -1 | quality 49 -> sellIn -2 | quality 47
+aged brie | sellIn -1 | quality 50 -> sellIn -2 | quality 48
+aged brie | sellIn -1 | quality 51 -> sellIn -2 | quality 49
+aged brie | sellIn -1 | quality 80 -> sellIn -2 | quality 78
+aged brie | sellIn 0 | quality -1 -> sellIn -1 | quality -1
+aged brie | sellIn 0 | quality 0 -> sellIn -1 | quality 0
+aged brie | sellIn 0 | quality 1 -> sellIn -1 | quality 0
+aged brie | sellIn 0 | quality 2 -> sellIn -1 | quality 0
+aged brie | sellIn 0 | quality 48 -> sellIn -1 | quality 46
+aged brie | sellIn 0 | quality 49 -> sellIn -1 | quality 47
+aged brie | sellIn 0 | quality 50 -> sellIn -1 | quality 48
+aged brie | sellIn 0 | quality 51 -> sellIn -1 | quality 49
+aged brie | sellIn 0 | quality 80 -> sellIn -1 | quality 78
+aged brie | sellIn 1 | quality -1 -> sellIn 0 | quality -1
+aged brie | sellIn 1 | quality 0 -> sellIn 0 | quality 0
+aged brie | sellIn 1 | quality 1 -> sellIn 0 | quality 0
+aged brie | sellIn 1 | quality 2 -> sellIn 0 | quality 1
+aged brie | sellIn 1 | quality 48 -> sellIn 0 | quality 47
+aged brie | sellIn 1 | quality 49 -> sellIn 0 | quality 48
+aged brie | sellIn 1 | quality 50 -> sellIn 0 | quality 49
+aged brie | sellIn 1 | quality 51 -> sellIn 0 | quality 50
+aged brie | sellIn 1 | quality 80 -> sellIn 0 | quality 79
+aged brie | sellIn 5 | quality -1 -> sellIn 4 | quality -1
+aged brie | sellIn 5 | quality 0 -> sellIn 4 | quality 0
+aged brie | sellIn 5 | quality 1 -> sellIn 4 | quality 0
+aged brie | sellIn 5 | quality 2 -> sellIn 4 | quality 1
+aged brie | sellIn 5 | quality 48 -> sellIn 4 | quality 47
+aged brie | sellIn 5 | quality 49 -> sellIn 4 | quality 48
+aged brie | sellIn 5 | quality 50 -> sellIn 4 | quality 49
+aged brie | sellIn 5 | quality 51 -> sellIn 4 | quality 50
+aged brie | sellIn 5 | quality 80 -> sellIn 4 | quality 79
+aged brie | sellIn 6 | quality -1 -> sellIn 5 | quality -1
+aged brie | sellIn 6 | quality 0 -> sellIn 5 | quality 0
+aged brie | sellIn 6 | quality 1 -> sellIn 5 | quality 0
+aged brie | sellIn 6 | quality 2 -> sellIn 5 | quality 1
+aged brie | sellIn 6 | quality 48 -> sellIn 5 | quality 47
+aged brie | sellIn 6 | quality 49 -> sellIn 5 | quality 48
+aged brie | sellIn 6 | quality 50 -> sellIn 5 | quality 49
+aged brie | sellIn 6 | quality 51 -> sellIn 5 | quality 50
+aged brie | sellIn 6 | quality 80 -> sellIn 5 | quality 79
+aged brie | sellIn 10 | quality -1 -> sellIn 9 | quality -1
+aged brie | sellIn 10 | quality 0 -> sellIn 9 | quality 0
+aged brie | sellIn 10 | quality 1 -> sellIn 9 | quality 0
+aged brie | sellIn 10 | quality 2 -> sellIn 9 | quality 1
+aged brie | sellIn 10 | quality 48 -> sellIn 9 | quality 47
+aged brie | sellIn 10 | quality 49 -> sellIn 9 | quality 48
+aged brie | sellIn 10 | quality 50 -> sellIn 9 | quality 49
+aged brie | sellIn 10 | quality 51 -> sellIn 9 | quality 50
+aged brie | sellIn 10 | quality 80 -> sellIn 9 | quality 79
+aged brie | sellIn 11 | quality -1 -> sellIn 10 | quality -1
+aged brie | sellIn 11 | quality 0 -> sellIn 10 | quality 0
+aged brie | sellIn 11 | quality 1 -> sellIn 10 | quality 0
+aged brie | sellIn 11 | quality 2 -> sellIn 10 | quality 1
+aged brie | sellIn 11 | quality 48 -> sellIn 10 | quality 47
+aged brie | sellIn 11 | quality 49 -> sellIn 10 | quality 48
+aged brie | sellIn 11 | quality 50 -> sellIn 10 | quality 49
+aged brie | sellIn 11 | quality 51 -> sellIn 10 | quality 50
+aged brie | sellIn 11 | quality 80 -> sellIn 10 | quality 79"
+`;

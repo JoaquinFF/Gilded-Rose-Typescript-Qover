@@ -5,7 +5,7 @@
 - Refactored `updateQuality` into one small function per item type and added **Conjured** items ([requirements](GildedRoseRequirements.md)).
 - Tests first: a golden master that locks the original behaviour, plus readable tests per rule. Then small refactoring steps, then Conjured with TDD.
 - Key decisions: an item is Conjured if its name starts with `Conjured`; it loses 2 quality per day, 4 after the sell date.
-- Run it: `npm install && npm run test:jest`.
+- Run it: `npm install && npm test`.
 
 The starting code is the TypeScript version of Emily Bache's [GildedRose-Refactoring-Kata](https://github.com/emilybache/GildedRose-Refactoring-Kata) (first commit of this repo, unchanged).
 
@@ -20,7 +20,7 @@ npm install        # or: yarn install
 ## Running
 
 ```sh
-npm run test:jest          # or: yarn test:jest — all tests + coverage
+npm test                   # or: yarn test — all tests + coverage (same as test:jest)
 npm run test:jest:watch    # watch mode
 npx ts-node test/golden-master-text-test.ts 10   # print the inventory for 10 days
 ```
@@ -67,9 +67,11 @@ function ruleFor(item: Item): UpdateRule {
 
 ## Known issues (inherited from the kata)
 
+These come unchanged from the original kata (see the first commit, `package.json`). I didn't introduce them, and I documented them instead of fixing them to keep the scope on the exercise.
+
 - `npm run compile` / `yarn compile` fails on third-party typings and leaves `.js` files next to the sources.
 - After that, the tests fail with "Multiple configurations found" until those generated files are deleted.
-- The `pretest` cleanup meant to delete them never runs (wrong script name, and rimraf 4 needs `--glob`). The tests don't need `compile`.
+- The original `pretest` script (`rimraf app/**/*.js test/**/*.js`) is meant to delete them but does nothing: rimraf 4 needs `--glob`. The tests don't need `compile`.
 
 ## What I would do with more time
 

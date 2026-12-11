@@ -25,6 +25,39 @@ function decreaseQuality(item: Item): void {
   }
 }
 
+function updateNormalItem(item: Item): void {
+  decreaseQuality(item);
+  item.sellIn = item.sellIn - 1;
+  if (item.sellIn >= 0) {
+    return;
+  }
+  decreaseQuality(item);
+}
+
+function updateAgedBrie(item: Item): void {
+  increaseQuality(item);
+  item.sellIn = item.sellIn - 1;
+  if (item.sellIn >= 0) {
+    return;
+  }
+  increaseQuality(item);
+}
+
+function updateBackstagePass(item: Item): void {
+  increaseQuality(item);
+  if (item.sellIn < 11) {
+    increaseQuality(item);
+  }
+  if (item.sellIn < 6) {
+    increaseQuality(item);
+  }
+  item.sellIn = item.sellIn - 1;
+  if (item.sellIn >= 0) {
+    return;
+  }
+  item.quality = item.quality - item.quality;
+}
+
 export class GildedRose {
   items: Array<Item>;
 
@@ -37,38 +70,18 @@ export class GildedRose {
       const item = this.items[i];
 
       if (item.name == 'Sulfuras, Hand of Ragnaros') {
+        // Legendary item: sellIn and quality never change.
         continue;
       }
-
-      if (item.name != 'Aged Brie' && item.name != 'Backstage passes to a TAFKAL80ETC concert') {
-        decreaseQuality(item);
-      } else {
-        increaseQuality(item);
-        if (item.name == 'Backstage passes to a TAFKAL80ETC concert') {
-          if (item.sellIn < 11) {
-            increaseQuality(item);
-          }
-          if (item.sellIn < 6) {
-            increaseQuality(item);
-          }
-        }
-      }
-
-      item.sellIn = item.sellIn - 1;
-
-      if (item.sellIn >= 0) {
+      if (item.name == 'Aged Brie') {
+        updateAgedBrie(item);
         continue;
       }
-
-      if (item.name != 'Aged Brie') {
-        if (item.name != 'Backstage passes to a TAFKAL80ETC concert') {
-          decreaseQuality(item);
-        } else {
-          item.quality = item.quality - item.quality
-        }
-      } else {
-        increaseQuality(item);
+      if (item.name == 'Backstage passes to a TAFKAL80ETC concert') {
+        updateBackstagePass(item);
+        continue;
       }
+      updateNormalItem(item);
     }
 
     return this.items;

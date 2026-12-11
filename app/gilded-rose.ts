@@ -29,22 +29,24 @@ function decreaseQuality(item: Item): void {
   }
 }
 
+function isExpired(item: Item): boolean {
+  return item.sellIn < 0;
+}
+
 function updateNormalItem(item: Item): void {
   decreaseQuality(item);
   item.sellIn = item.sellIn - 1;
-  if (item.sellIn >= 0) {
-    return;
+  if (isExpired(item)) {
+    decreaseQuality(item);
   }
-  decreaseQuality(item);
 }
 
 function updateAgedBrie(item: Item): void {
   increaseQuality(item);
   item.sellIn = item.sellIn - 1;
-  if (item.sellIn >= 0) {
-    return;
+  if (isExpired(item)) {
+    increaseQuality(item);
   }
-  increaseQuality(item);
 }
 
 function updateBackstagePass(item: Item): void {
@@ -56,10 +58,9 @@ function updateBackstagePass(item: Item): void {
     increaseQuality(item);
   }
   item.sellIn = item.sellIn - 1;
-  if (item.sellIn >= 0) {
-    return;
+  if (isExpired(item)) {
+    item.quality = item.quality - item.quality;
   }
-  item.quality = item.quality - item.quality;
 }
 
 function updateSulfuras(_item: Item): void {
